@@ -1,0 +1,11 @@
+C:\Users\hp\Desktop\test1\Bank_account_management_ststem\Bank_account_management_ststem\bin\Debug\Bank_account_management_ststem.exe.config
+C:\Users\hp\Desktop\test1\Bank_account_management_ststem\Bank_account_management_ststem\bin\Debug\Bank_account_management_ststem.exe
+C:\Users\hp\Desktop\test1\Bank_account_management_ststem\Bank_account_management_ststem\bin\Debug\Bank_account_management_ststem.pdb
+C:\Users\hp\Desktop\test1\Bank_account_management_ststem\Bank_account_management_ststem\obj\Debug\Bank_account_management_ststem.csproj.AssemblyReference.cache
+C:\Users\hp\Desktop\test1\Bank_account_management_ststem\Bank_account_management_ststem\obj\Debug\Bank_account_management_ststem.Form1.resources
+C:\Users\hp\Desktop\test1\Bank_account_management_ststem\Bank_account_management_ststem\obj\Debug\Bank_account_management_ststem.Properties.Resources.resources
+C:\Users\hp\Desktop\test1\Bank_account_management_ststem\Bank_account_management_ststem\obj\Debug\Bank_account_management_ststem.csproj.GenerateResource.cache
+C:\Users\hp\Desktop\test1\Bank_account_management_ststem\Bank_account_management_ststem\obj\Debug\Bank_account_management_ststem.csproj.CoreCompileInputs.cache
+C:\Users\hp\Desktop\test1\Bank_account_management_ststem\Bank_account_management_ststem\obj\Debug\Bank_account_management_ststem.exe
+C:\Users\hp\Desktop\test1\Bank_account_management_ststem\Bank_account_management_ststem\obj\Debug\Bank_account_management_ststem.pdb
+C:\Users\hp\Desktop\test1\Bank_account_management_ststem\Bank_account_management_ststem\obj\Debug\Bank_account_management_ststem.exe.config
